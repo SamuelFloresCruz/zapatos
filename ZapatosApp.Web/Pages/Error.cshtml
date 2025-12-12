@@ -1,0 +1,21 @@
+﻿@page
+@model ErrorModel
+@{
+    ViewData["Title"] = "Error";
+}
+
+<h1 class="text-danger">Error.</h1>
+<h2 class="text-danger">Ocurrió un error procesando su solicitud.</h2>
+
+@if (Model.ShowRequestId)
+{
+    <p>
+        <strong>Request ID:</strong> <code>@Model.RequestId</code>
+    </p>
+}
+
+<h3>Sugerencias de desarrollo:</h3>
+<ul>
+    <li>Cambiar al <strong>entorno de desarrollo</strong> muestra información detallada sobre errores.</li>
+    <li>El <strong>entorno de desarrollo</strong> no debe habilitarse en aplicaciones implementadas.</li>
+</ul>

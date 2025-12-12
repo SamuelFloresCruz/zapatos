@@ -1,0 +1,31 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Bienvenido a ZapatosApp</h1>
+    <p class="lead">Sistema de gestión de zapatos con arquitectura limpia</p>
+    
+    <div class="row mt-5">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Gestión de Zapatos</h5>
+                    <p class="card-text">Administra tu inventario de zapatos de manera eficiente</p>
+                    <a asp-page="/Zapatos/Index" class="btn btn-primary">Ver Zapatos</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Categorías</h5>
+                    <p class="card-text">Organiza tus productos por categorías</p>
+                    <a asp-page="/Categorias/Index" class="btn btn-primary">Ver Categorías</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

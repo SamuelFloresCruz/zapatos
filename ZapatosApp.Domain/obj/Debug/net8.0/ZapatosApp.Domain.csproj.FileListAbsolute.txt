@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\bin\Debug\net8.0\ZapatosApp.Domain.deps.json
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\bin\Debug\net8.0\ZapatosApp.Domain.dll
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\bin\Debug\net8.0\ZapatosApp.Domain.pdb
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\obj\Debug\net8.0\ZapatosApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\obj\Debug\net8.0\ZapatosApp.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\obj\Debug\net8.0\ZapatosApp.Domain.AssemblyInfo.cs
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\obj\Debug\net8.0\ZapatosApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\obj\Debug\net8.0\ZapatosApp.Domain.dll
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\obj\Debug\net8.0\refint\ZapatosApp.Domain.dll
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\obj\Debug\net8.0\ZapatosApp.Domain.pdb
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Domain\obj\Debug\net8.0\ref\ZapatosApp.Domain.dll

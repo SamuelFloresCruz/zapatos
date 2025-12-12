@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\bin\Debug\net8.0\ZapatosApp.Infrastructure.deps.json
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\bin\Debug\net8.0\ZapatosApp.Infrastructure.runtimeconfig.json
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\bin\Debug\net8.0\ZapatosApp.Infrastructure.dll
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\bin\Debug\net8.0\ZapatosApp.Infrastructure.pdb
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\bin\Debug\net8.0\ZapatosApp.Domain.dll
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\bin\Debug\net8.0\ZapatosApp.Domain.pdb
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosApp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosApp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosApp.Infrastructure.AssemblyInfo.cs
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosApp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosA.E832F115.Up2Date
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosApp.Infrastructure.dll
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\refint\ZapatosApp.Infrastructure.dll
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosApp.Infrastructure.pdb
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ZapatosApp.Infrastructure.genruntimeconfig.cache
+C:\Users\user\Desktop\nuevo-zapato\ZapatosApp.Infrastructure\obj\Debug\net8.0\ref\ZapatosApp.Infrastructure.dll

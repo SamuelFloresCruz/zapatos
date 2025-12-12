@@ -1,0 +1,47 @@
+@page "{id:int}"
+@model ZapatosApp.Web.Pages.Categorias.DetailsModel
+@{
+    ViewData["Title"] = "Detalles de la Categoría";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">Nombre</dt>
+        <dd class="col-sm-9">@Model.Categoria.Nombre</dd>
+        
+        <dt class="col-sm-3">Descripción</dt>
+        <dd class="col-sm-9">@Model.Categoria.Descripcion</dd>
+    </dl>
+</div>
+
+@if (Model.Categoria.Zapatos.Any())
+{
+    <h3 class="mt-4">Zapatos en esta categoría</h3>
+    <table class="table table-sm">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Marca</th>
+                <th>Precio</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var zapato in Model.Categoria.Zapatos)
+            {
+                <tr>
+                    <td>@zapato.Nombre</td>
+                    <td>@zapato.Marca</td>
+                    <td>@zapato.Precio.ToString("C")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.Categoria.Id" class="btn btn-primary">Editar</a>
+    <a asp-page="./Index" class="btn btn-secondary">Volver</a>
+</div>

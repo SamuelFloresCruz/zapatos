@@ -1,0 +1,40 @@
+@page "{id:int}"
+@model ZapatosApp.Web.Pages.Zapatos.DetailsModel
+@{
+    ViewData["Title"] = "Detalles del Zapato";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">Nombre</dt>
+        <dd class="col-sm-9">@Model.Zapato.Nombre</dd>
+        
+        <dt class="col-sm-3">Marca</dt>
+        <dd class="col-sm-9">@Model.Zapato.Marca</dd>
+        
+        <dt class="col-sm-3">Precio</dt>
+        <dd class="col-sm-9">@Model.Zapato.Precio.ToString("C")</dd>
+        
+        <dt class="col-sm-3">Talla</dt>
+        <dd class="col-sm-9">@Model.Zapato.Talla</dd>
+        
+        <dt class="col-sm-3">Color</dt>
+        <dd class="col-sm-9">@Model.Zapato.Color</dd>
+        
+        <dt class="col-sm-3">Stock</dt>
+        <dd class="col-sm-9">@Model.Zapato.Stock</dd>
+        
+        <dt class="col-sm-3">Descripción</dt>
+        <dd class="col-sm-9">@Model.Zapato.Descripcion</dd>
+        
+        <dt class="col-sm-3">Categoría</dt>
+        <dd class="col-sm-9">@Model.Zapato.Categoria?.Nombre</dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.Zapato.Id" class="btn btn-primary">Editar</a>
+    <a asp-page="./Index" class="btn btn-secondary">Volver</a>
+</div>

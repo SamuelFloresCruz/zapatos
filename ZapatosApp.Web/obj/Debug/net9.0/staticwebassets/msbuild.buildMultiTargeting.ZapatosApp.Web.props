@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ZapatosApp.Web.props" />
+</Project>

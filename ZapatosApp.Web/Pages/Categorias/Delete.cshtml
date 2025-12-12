@@ -1,0 +1,25 @@
+@page "{id:int}"
+@model ZapatosApp.Web.Pages.Categorias.DeleteModel
+@{
+    ViewData["Title"] = "Eliminar Categoría";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<h3>¿Está seguro que desea eliminar esta categoría?</h3>
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">Nombre</dt>
+        <dd class="col-sm-9">@Model.Categoria.Nombre</dd>
+        
+        <dt class="col-sm-3">Descripción</dt>
+        <dd class="col-sm-9">@Model.Categoria.Descripcion</dd>
+    </dl>
+    
+    <form method="post">
+        <input type="hidden" asp-for="Categoria.Id" />
+        <button type="submit" class="btn btn-danger">Eliminar</button>
+        <a asp-page="./Index" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>
